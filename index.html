@@ -365,6 +365,102 @@ label{font-size:11px;color:var(--mu);display:block;margin-bottom:3px;margin-top:
 .insight-card{background:var(--sf2);border-radius:10px;padding:13px 15px;margin-bottom:8px;border-left:3px solid var(--gd);}
 .insight-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--gd);margin-bottom:5px;}
 .insight-text{font-size:13px;color:var(--tx);line-height:1.6;}
+
+/* ══ BAD HABITS TRACKER ══ */
+.bad-habit-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--br);}
+.bad-habit-row:last-child{border-bottom:none;}
+.bad-habit-name{flex:1;font-size:13px;}
+.bad-habit-count{display:flex;align-items:center;gap:8px;}
+.count-btn{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--br2);background:var(--sf2);font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--tx);font-family:inherit;transition:all .15s;}
+.count-btn:hover{border-color:var(--gd);color:var(--gd);}
+.count-display{font-size:18px;font-weight:700;font-family:'Playfair Display',serif;min-width:30px;text-align:center;color:var(--co);}
+.count-display.zero{color:var(--gr);}
+
+/* ══ READING TRACKER ══ */
+.reading-book-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--br);}
+.reading-book-row:last-child{border-bottom:none;}
+.reading-progress{flex:1;}
+.reading-title{font-size:13px;font-weight:600;margin-bottom:4px;}
+.reading-meta{font-size:11px;color:var(--mu);}
+.reading-pb{height:5px;background:var(--sf3);border-radius:3px;margin-top:4px;}
+.reading-pf{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--tl),var(--gd));transition:width .4s;}
+.pages-today{font-size:20px;font-weight:700;color:var(--tl);font-family:'Playfair Display',serif;min-width:50px;text-align:center;}
+
+/* ══ NET WORTH ══ */
+.nw-item{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--br);font-size:13px;}
+.nw-item:last-child{border-bottom:none;}
+.nw-label{flex:1;color:var(--mu);}
+.nw-value{font-weight:600;font-family:'Playfair Display',serif;}
+.nw-positive{color:var(--gr);}
+.nw-negative{color:var(--co);}
+
+/* ══ CBT THOUGHT RECORD ══ */
+.cbt-card{background:linear-gradient(135deg,var(--sf2),rgba(116,185,255,.05));border:1px solid rgba(116,185,255,.15);border-radius:var(--r);padding:14px;margin-bottom:10px;}
+.cbt-step{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.8px;color:var(--bl);margin-bottom:4px;}
+
+/* ══ STREAK COUNTER ══ */
+.streak-big{font-size:48px;font-weight:700;font-family:'Playfair Display',serif;color:var(--gd);text-align:center;}
+.streak-label{font-size:13px;color:var(--mu);text-align:center;margin-top:4px;}
+.streak-fire{font-size:36px;}
+
+/* ══ LIFE OS COMPLETE ══ */
+/* Emotion wheel */
+.emotion-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;}
+.emotion-chip{padding:4px 10px;border-radius:20px;font-size:12px;cursor:pointer;border:1px solid var(--br2);background:var(--sf2);color:var(--mu);transition:all .15s;}
+.emotion-chip:hover{transform:scale(1.05);}
+.emotion-chip.sel{font-weight:600;border-width:2px;}
+
+/* Life area cards */
+.life-area{background:var(--sf2);border-radius:10px;padding:13px 15px;margin-bottom:10px;border-left:3px solid var(--gd);}
+.life-area-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;margin-bottom:8px;}
+.life-score{font-size:28px;font-weight:700;font-family:'Playfair Display',serif;}
+
+/* Investment tracker */
+.invest-row{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--br);font-size:13px;}
+.invest-row:last-child{border-bottom:none;}
+.invest-name{flex:1;font-weight:500;}
+.invest-val{font-weight:600;color:var(--gr);}
+.invest-gain{font-size:11px;}
+
+/* Body metrics */
+.body-metric{background:var(--sf2);border-radius:9px;padding:12px;text-align:center;border:1px solid var(--br);}
+.bm-val{font-size:22px;font-weight:700;font-family:'Playfair Display',serif;color:var(--gd);}
+.bm-label{font-size:10px;color:var(--hi);margin-top:2px;text-transform:uppercase;letter-spacing:.5px;}
+.bm-trend{font-size:11px;margin-top:3px;}
+
+/* Ikigai */
+.ikigai-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;}
+.ikigai-cell{background:var(--sf2);border-radius:9px;padding:12px;border:1px solid var(--br);}
+.ikigai-label{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.7px;margin-bottom:6px;}
+
+/* Visualization log */
+.viz-card{background:linear-gradient(135deg,rgba(162,155,254,.08),rgba(212,168,83,.05));border:1px solid rgba(162,155,254,.2);border-radius:10px;padding:14px;margin-bottom:8px;}
+
+/* Delete button everywhere */
+.del-btn{background:var(--cob);color:var(--co);border:1px solid rgba(255,107,107,.25);border-radius:6px;padding:3px 8px;font-size:11px;cursor:pointer;font-family:inherit;transition:all .15s;}
+.del-btn:hover{background:rgba(255,107,107,.2);}
+
+/* Gratitude */
+.grat-item{display:flex;align-items:flex-start;gap:8px;padding:8px 0;border-bottom:1px solid var(--br);font-size:13px;}
+.grat-item:last-child{border-bottom:none;}
+.grat-num{width:22px;height:22px;border-radius:50%;background:var(--gdb);color:var(--gd);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;}
+
+/* Values */
+.value-item{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--sf2);border-radius:8px;margin-bottom:6px;cursor:move;}
+.value-rank{font-size:18px;font-weight:700;font-family:'Playfair Display',serif;color:var(--gd);min-width:24px;}
+.value-name{flex:1;font-size:13px;font-weight:500;}
+
+/* Business metrics */
+.biz-metric{background:var(--sf2);border-radius:9px;padding:12px;border:1px solid var(--br);text-align:center;}
+.biz-val{font-size:20px;font-weight:700;font-family:'Playfair Display',serif;}
+.biz-label{font-size:10px;color:var(--hi);margin-top:2px;}
+
+/* Skill progress */
+.skill-row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--br);}
+.skill-name{flex:1;font-size:13px;font-weight:500;}
+.skill-level{font-size:11px;color:var(--mu);}
+.skill-pb{width:80px;height:5px;background:var(--sf3);border-radius:3px;overflow:hidden;}
+.skill-pf{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--tl),var(--gd));}
 </style>
 </head>
 <body>
@@ -488,6 +584,13 @@ label{font-size:11px;color:var(--mu);display:block;margin-bottom:3px;margin-top:
   </div>
   <div class="ng">
     <div class="nl">बढ़ना — Grow</div>
+    <div class="ni" onclick="go('mindset')"><div class="ndot" style="background:var(--pu)"></div>🧠 Mindset & Psyche</div>
+    <div class="ni" onclick="go('emotions')"><div class="ndot" style="background:var(--pk)"></div>❤️ Emotions & EQ</div>
+    <div class="ni" onclick="go('body')"><div class="ndot" style="background:var(--gr)"></div>💪 Body Metrics</div>
+    <div class="ni" onclick="go('business')"><div class="ndot" style="background:var(--am)"></div>💼 Career & Business</div>
+    <div class="ni" onclick="go('skills')"><div class="ndot" style="background:var(--bl)"></div>🎯 Skills & Learning</div>
+    <div class="ni" onclick="go('purpose')"><div class="ndot" style="background:var(--gd)"></div>🌟 Purpose & Ikigai</div>
+    <div class="ni" onclick="go('gratitude')"><div class="ndot" style="background:var(--tl)"></div>🙏 Gratitude & Service</div>
     <div class="ni" onclick="go('library')"><div class="ndot" style="background:var(--gd)"></div>Library & Books 📚</div>
     <div class="ni" onclick="go('authors')"><div class="ndot" style="background:var(--pu)"></div>Authors 👤</div>
     <div class="ni" onclick="go('people')"><div class="ndot" style="background:var(--tl)"></div>People CRM</div>
@@ -646,7 +749,32 @@ label{font-size:11px;color:var(--mu);display:block;margin-bottom:3px;margin-top:
       <div class="aib" id="q-ai-t"></div>
     </div>
   </div>
-  <div style="font-weight:600;font-size:14px;margin:6px 0 8px;">Past Reflections</div>
+  
+<!-- CBT THOUGHT RECORD -->
+<div class="card" style="border-color:rgba(116,185,255,.2);margin-bottom:12px;">
+  <div class="ct" style="color:var(--bl);">🧠 CBT Thought Record — Negative thoughts ko challenge karo</div>
+  <div style="font-size:12px;color:var(--mu);margin-bottom:10px;">Cognitive Behavioral Therapy — thoughts ko reframe karo.</div>
+  <div class="cbt-card">
+    <div class="cbt-step">Step 1 — Situation</div>
+    <textarea id="cbt-situation" rows="2" placeholder="Kya hua? Kab hua? Kahan?"></textarea>
+    <div class="cbt-step" style="margin-top:8px;">Step 2 — Automatic Thought</div>
+    <textarea id="cbt-thought" rows="2" placeholder="Turant kya socha? (e.g. 'Main kuch nahi kar sakta')"></textarea>
+    <div class="cbt-step" style="margin-top:8px;">Step 3 — Emotion + Intensity</div>
+    <div class="g2" style="margin-top:0;">
+      <input type="text" id="cbt-emotion" placeholder="e.g. Sad, Anxious, Angry...">
+      <input type="number" id="cbt-intensity" min="1" max="10" placeholder="Intensity 1-10">
+    </div>
+    <div class="cbt-step" style="margin-top:8px;">Step 4 — Challenge the thought</div>
+    <textarea id="cbt-challenge" rows="2" placeholder="Kya yeh sach hai? Evidence kya hai against this thought?"></textarea>
+    <div class="cbt-step" style="margin-top:8px;">Step 5 — Balanced thought</div>
+    <textarea id="cbt-balanced" rows="2" placeholder="Ek balanced, realistic thought likho..."></textarea>
+    <button class="btn btn-g btn-sm" style="margin-top:10px;" onclick="saveCBT()">Save Thought Record</button>
+  </div>
+  <div style="font-weight:600;font-size:13px;margin:10px 0 6px;">Past Records</div>
+  <div id="cbt-records"></div>
+</div>
+
+<div style="font-weight:600;font-size:14px;margin:6px 0 8px;">Past Reflections</div>
   <div id="refls-list"></div>
 </div>
 
@@ -698,17 +826,50 @@ label{font-size:11px;color:var(--mu);display:block;margin-bottom:3px;margin-top:
 <!-- ════ HABITS ════ -->
 <div class="page" id="page-habits">
   <div class="ph">
-    <div><div class="ptitle">Habits</div><div class="psub">Jo roz hota hai, wahi life hoti hai.</div></div>
-    <button class="btn btn-g btn-sm" onclick="addHabit()">+ Add Habit</button>
+    <div><div class="ptitle">Habits</div><div class="psub">Good habits build. Bad habits break.</div></div>
+    <div class="pbr">
+      <button class="btn btn-g btn-sm" onclick="addGoodHabit()">+ Good Habit</button>
+      <button class="btn btn-r btn-sm" onclick="addBadHabit()">+ Bad Habit to Break</button>
+    </div>
   </div>
-  <div class="card"><div class="ct">Aaj ka Check-in</div><div id="habits-today"></div>
+
+  <!-- GOOD HABITS -->
+  <div class="card">
+    <div class="ct">✅ Good Habits — Aaj ka check-in</div>
+    <div id="habits-today"></div>
     <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:10px;">
       <button class="btn btn-g" onclick="saveHabitLog()">Save Today</button>
       <button class="btn btn-sm" onclick="jarvisHabits()">✦ Analyze</button>
     </div>
-    <div id="habits-ai" style="display:none;margin-top:10px" class="aip"><div class="aih"><div class="aic">J</div><div class="ait">Habits Analysis</div></div><div class="aib" id="habits-ai-t"></div></div>
+    <div id="habits-ai" style="display:none;margin-top:10px" class="aip">
+      <div class="aih"><div class="aic">J</div><div class="ait">Habits Analysis</div></div>
+      <div class="aib" id="habits-ai-t"></div>
+    </div>
   </div>
-  <div class="card"><div class="ct">30-Day Grid</div><div id="h-grid-sel" style="margin-bottom:8px;"></div><div id="h-grid"></div></div>
+
+  <!-- BAD HABITS TRACKER -->
+  <div class="card" style="border-color:rgba(255,107,107,.2);">
+    <div class="ct" style="color:var(--co);">🚫 Bad Habits — Break Karo</div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px;">Aaj kitni baar kiya? Count karo — awareness hi pehla step hai.</div>
+    <div id="bad-habits-today"></div>
+    <button class="btn btn-sm" style="margin-top:8px;" onclick="saveBadHabitLog()">Save Count</button>
+  </div>
+
+  <!-- READING TRACKER -->
+  <div class="card" style="border-color:rgba(78,205,196,.2);">
+    <div class="ct" style="color:var(--tl);">📖 Reading Tracker — Aaj kitne pages padhe?</div>
+    <div id="reading-tracker-list"></div>
+    <div style="margin-top:10px;">
+      <button class="btn btn-t btn-sm" onclick="logReadingSession()">+ Log Reading Session</button>
+    </div>
+  </div>
+
+  <!-- 30 DAY GRID -->
+  <div class="card">
+    <div class="ct">30-Day Grid</div>
+    <div id="h-grid-sel" style="margin-bottom:8px;"></div>
+    <div id="h-grid"></div>
+  </div>
 </div>
 
 <!-- ════ FITNESS & DIET ════ -->
@@ -978,7 +1139,31 @@ label{font-size:11px;color:var(--mu);display:block;margin-bottom:3px;margin-top:
     <div class="met"><div class="ml">Net Savings</div><div class="mv" id="fi-net">₹0</div></div>
   </div>
   <div class="card"><div class="ct">Expense Breakdown</div><div id="fin-break"></div></div>
-  <div class="card"><div class="ct">All Transactions</div><div id="fin-list"></div></div>
+  
+<!-- NET WORTH TRACKER -->
+<div class="card" style="border-color:rgba(85,239,196,.2);">
+  <div class="ct" style="color:var(--gr);">💰 Net Worth Tracker</div>
+  <div style="font-size:12px;color:var(--mu);margin-bottom:10px;">Assets minus Liabilities = tumhara asli financial health</div>
+  <div class="g2" style="margin-top:0;">
+    <div><label>💵 Cash in hand (₹)</label><input type="number" id="nw-cash" placeholder="0"></div>
+    <div><label>🏦 Bank balance (₹)</label><input type="number" id="nw-bank" placeholder="0"></div>
+  </div>
+  <div class="g2" style="margin-top:0;">
+    <div><label>📈 Investments/Stocks/MF (₹)</label><input type="number" id="nw-invest" placeholder="0"></div>
+    <div><label>🏠 Property value (₹)</label><input type="number" id="nw-property" placeholder="0"></div>
+  </div>
+  <div class="g2" style="margin-top:0;">
+    <div><label>🏦 Loans/EMI pending (₹)</label><input type="number" id="nw-loans" placeholder="0"></div>
+    <div><label>💳 Credit card dues (₹)</label><input type="number" id="nw-cc" placeholder="0"></div>
+  </div>
+  <div class="g2" style="margin-top:0;">
+    <div><label>Other assets (₹)</label><input type="number" id="nw-other-asset" placeholder="0"></div>
+    <div><label>Other liabilities (₹)</label><input type="number" id="nw-other-liab" placeholder="0"></div>
+  </div>
+  <button class="btn btn-g" style="margin-top:10px;" onclick="saveNetWorth()">Calculate Net Worth</button>
+  <div id="nw-result"></div>
+</div>
+<div class="card"><div class="ct">All Transactions</div><div id="fin-list"></div></div>
 </div>
 
 <!-- ════ REPORTS ════ -->
@@ -1442,6 +1627,337 @@ label{font-size:11px;color:var(--mu);display:block;margin-bottom:3px;margin-top:
   <div id="cal-l"></div>
 </div>
 
+
+<!-- ════ MINDSET & PSYCHE ════ -->
+<div class="page" id="page-mindset">
+  <div class="ph"><div><div class="ptitle">🧠 Mindset & Psyche</div><div class="psub">Dweck · Frankl · Maltz · Burns · Robbins</div></div>
+    <button class="btn btn-g btn-sm" onclick="jarvisMindset()">✦ JARVIS Analyze</button>
+  </div>
+
+  <!-- DAILY MINDSET CHECK -->
+  <div class="card card-g">
+    <div class="ct">Daily Mindset Check-in</div>
+    <div class="g3">
+      <div class="met"><div class="ml">Confidence (1-10)</div><div class="erow" id="conf-row" style="justify-content:center;margin-top:4px;"></div></div>
+      <div class="met"><div class="ml">Stress (1-10)</div><div class="erow" id="stress-row" style="justify-content:center;margin-top:4px;"></div></div>
+      <div class="met"><div class="ml">Focus (1-10)</div><div class="erow" id="focus-row" style="justify-content:center;margin-top:4px;"></div></div>
+    </div>
+    <label>Mindset today — Growth ya Fixed?</label>
+    <div style="display:flex;gap:8px;margin-top:6px;">
+      <button class="btn" id="ms-growth" onclick="setMindset('growth')">🌱 Growth Mindset</button>
+      <button class="btn" id="ms-fixed" onclick="setMindset('fixed')">🔒 Fixed Mindset</button>
+    </div>
+    <label style="margin-top:10px;">Limiting belief aaj jo aayi</label>
+    <input type="text" id="limiting-belief" placeholder="e.g. Main successful nahi ho sakta...">
+    <label>Challenge — Is belief ka kya evidence nahi hai?</label>
+    <textarea id="belief-challenge" rows="2" placeholder="Yeh belief galat kyun hai?"></textarea>
+    <button class="btn btn-g" style="margin-top:10px;" onclick="saveMindsetLog()">Save Mindset Log</button>
+  </div>
+
+  <!-- VISUALIZATION -->
+  <div class="card">
+    <div class="ct">🔮 Visualization Practice (Neville Goddard)</div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px;">"Assume the feeling of the wish fulfilled." — Neville Goddard</div>
+    <label>Aaj ki visualization — kya dekha/feel kiya?</label>
+    <div class="mic-row"><button class="mic-btn" id="mic-viz" onclick="startMic('viz-text','mic-viz','vs-viz')">🎤</button><span class="mic-status" id="vs-viz">Tap to speak</span></div>
+    <textarea id="viz-text" rows="3" placeholder="Main apne goal ko already achieved feel kar raha hoon. Meri feelings, surroundings, conversation..."></textarea>
+    <div class="g2" style="margin-top:0;">
+      <div><label>Duration (minutes)</label><input type="number" id="viz-dur" placeholder="10"></div>
+      <div><label>Vividness (1-10)</label><input type="number" id="viz-vivid" min="1" max="10" placeholder="8"></div>
+    </div>
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveViz()">Save Visualization</button>
+    <div id="viz-list" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- AFFIRMATIONS PRACTICE -->
+  <div class="card">
+    <div class="ct">💬 Self-Talk & Affirmations</div>
+    <label>Aaj ki affirmation</label>
+    <input type="text" id="affirm-text" placeholder="Main har din better hota ja raha hoon...">
+    <label>Kitni baar repeat ki?</label>
+    <input type="number" id="affirm-count" placeholder="21" min="1">
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveAffirm()">Log Affirmation</button>
+    <div id="affirm-list" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- JARVIS MINDSET ANALYSIS -->
+  <div id="mindset-ai" style="display:none;" class="aip">
+    <div class="aih"><div class="aic">J</div><div class="ait">Mindset Analysis</div></div>
+    <div class="aib" id="mindset-ai-t"></div>
+  </div>
+</div>
+
+<!-- ════ EMOTIONS & EQ ════ -->
+<div class="page" id="page-emotions">
+  <div class="ph"><div><div class="ptitle">❤️ Emotions & EQ</div><div class="psub">Goleman · Rosenberg · Plutchik · Ekman</div></div></div>
+
+  <!-- EMOTION LOG -->
+  <div class="card card-g">
+    <div class="ct">How are you feeling right now? (Plutchik's Wheel)</div>
+    <div class="emotion-grid" id="emotion-grid"></div>
+    <label style="margin-top:10px;">Why this feeling? Kya hua?</label>
+    <div class="mic-row"><button class="mic-btn" id="mic-emo" onclick="startMic('emotion-why','mic-emo','vs-emo')">🎤</button><span class="mic-status" id="vs-emo">Tap to speak</span></div>
+    <textarea id="emotion-why" rows="2" placeholder="Is feeling ki wajah kya hai?"></textarea>
+    <label>Body mein kahan feel ho raha hai? (somatic)</label>
+    <input type="text" id="emotion-body" placeholder="e.g. Chest tight, stomach uneasy, shoulders tense...">
+    <label>Need kya hai is emotion ke peeche? (NVC — Rosenberg)</label>
+    <input type="text" id="emotion-need" placeholder="e.g. Connection chahiye, safety chahiye, recognition chahiye...">
+    <button class="btn btn-g" style="margin-top:10px;" onclick="saveEmotion()">Log Emotion</button>
+  </div>
+
+  <!-- ANGER LOG -->
+  <div class="card">
+    <div class="ct">😤 Anger Log — Trigger → Response → Reflection</div>
+    <label>Trigger — Kya hua?</label>
+    <input type="text" id="anger-trigger" placeholder="Kya hua jis se gussa aaya?">
+    <label>Response — Maine kya kiya?</label>
+    <input type="text" id="anger-response" placeholder="Maine kya kiya/bola?">
+    <label>Reflection — Alag kya kar sakta tha?</label>
+    <textarea id="anger-reflect" rows="2" placeholder="Better response kya hota?"></textarea>
+    <label>Intensity (1-10)</label>
+    <input type="number" id="anger-intensity" min="1" max="10" placeholder="7">
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveAnger()">Save Anger Log</button>
+  </div>
+
+  <!-- RELATIONSHIP HEALTH -->
+  <div class="card">
+    <div class="ct">💝 Relationships Health Tracker</div>
+    <div id="rel-health-list"></div>
+    <button class="btn btn-g btn-sm" style="margin-top:8px;" onclick="addRelHealth()">+ Add Relationship Score</button>
+  </div>
+
+  <!-- PAST EMOTION LOGS -->
+  <div id="emotion-log-list" style="margin-top:10px;"></div>
+</div>
+
+<!-- ════ BODY METRICS ════ -->
+<div class="page" id="page-body">
+  <div class="ph"><div><div class="ptitle">💪 Body Metrics</div><div class="psub">Attia · Sinclair · Huberman · Greger</div></div>
+    <button class="btn btn-g btn-sm" onclick="saveBodyMetrics()">Save Today's Metrics</button>
+  </div>
+
+  <div class="card card-g">
+    <div class="ct">Today's Body Log</div>
+    <div class="g3">
+      <div><label>Weight (kg)</label><input type="number" id="bm-weight" step="0.1" placeholder="70.5"></div>
+      <div><label>Waist (cm)</label><input type="number" id="bm-waist" placeholder="82"></div>
+      <div><label>Energy (1-10)</label><input type="number" id="bm-energy" min="1" max="10" placeholder="7"></div>
+    </div>
+    <div class="g3">
+      <div><label>Resting HR (bpm)</label><input type="number" id="bm-hr" placeholder="68"></div>
+      <div><label>Steps today</label><input type="number" id="bm-steps" placeholder="8000"></div>
+      <div><label>Calories (approx)</label><input type="number" id="bm-cal" placeholder="1800"></div>
+    </div>
+    <label>Supplements taken today</label>
+    <input type="text" id="bm-supps" placeholder="Vitamin D, Omega 3, Magnesium...">
+    <label>Medicines</label>
+    <input type="text" id="bm-meds" placeholder="...">
+    <label>How does body feel? Any pain/discomfort?</label>
+    <textarea id="bm-notes" rows="2" placeholder="Back pain, headache, feeling great..."></textarea>
+  </div>
+
+  <div class="card">
+    <div class="ct">Body Trends</div>
+    <div class="g4" id="body-trends"></div>
+    <div id="body-history" style="margin-top:10px;"></div>
+  </div>
+
+  <div class="card">
+    <div class="ct">💊 Medical Log</div>
+    <label>Date of visit/symptom</label>
+    <input type="date" id="med-date">
+    <label>Doctor / Symptom / Diagnosis</label>
+    <input type="text" id="med-note" placeholder="Dr. Sharma se mila, BP high tha...">
+    <button class="btn btn-g btn-sm" style="margin-top:8px;" onclick="saveMedLog()">Save Medical Note</button>
+    <div id="med-list" style="margin-top:10px;"></div>
+  </div>
+</div>
+
+<!-- ════ CAREER & BUSINESS ════ -->
+<div class="page" id="page-business">
+  <div class="ph"><div><div class="ptitle">💼 Career & Business</div><div class="psub">Collins · Thiel · Gerber · Drucker</div></div>
+    <button class="btn btn-g btn-sm" onclick="saveWorkLog()">+ Log Today's Work</button>
+  </div>
+
+  <!-- BUSINESS METRICS -->
+  <div class="card card-g">
+    <div class="ct">Business/Career Metrics (This Month)</div>
+    <div class="g2">
+      <div><label>Revenue this month (₹)</label><input type="number" id="biz-rev" placeholder="0"></div>
+      <div><label>Target this month (₹)</label><input type="number" id="biz-target" placeholder="0"></div>
+    </div>
+    <div class="g2">
+      <div><label>New clients/leads</label><input type="number" id="biz-leads" placeholder="0"></div>
+      <div><label>Projects completed</label><input type="number" id="biz-proj" placeholder="0"></div>
+    </div>
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveBizMetrics()">Save Metrics</button>
+    <div id="biz-summary" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- DAILY WORK LOG -->
+  <div class="card">
+    <div class="ct">📋 Daily Work Log — What did you BUILD today?</div>
+    <label>Date</label><input type="date" id="work-date">
+    <label>What I built/achieved today</label>
+    <div class="mic-row"><button class="mic-btn" id="mic-work" onclick="startMic('work-done','mic-work','vs-work')">🎤</button><span class="mic-status" id="vs-work">Tap to speak</span></div>
+    <textarea id="work-done" rows="3" placeholder="Aaj maine kya kiya, kya banaya, kya achieve kiya..."></textarea>
+    <label>Blockers — Kya rok raha hai?</label>
+    <input type="text" id="work-blockers" placeholder="Kya obstacles hain?">
+    <label>Tomorrow's #1 priority</label>
+    <input type="text" id="work-tomorrow" placeholder="Kal sabse important kya karna hai?">
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveWorkLog()">Save Work Log</button>
+    <div id="work-log-list" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- INCOME STREAMS -->
+  <div class="card">
+    <div class="ct">💰 Income Streams</div>
+    <div id="income-streams-list"></div>
+    <button class="btn btn-g btn-sm" style="margin-top:8px;" onclick="addIncomeStream()">+ Add Income Stream</button>
+  </div>
+</div>
+
+<!-- ════ SKILLS & LEARNING ════ -->
+<div class="page" id="page-skills">
+  <div class="ph"><div><div class="ptitle">🎯 Skills & Learning</div><div class="psub">Kaufman · Young · Ericsson · Oakley</div></div>
+    <button class="btn btn-g btn-sm" onclick="addSkill()">+ Add Skill</button>
+  </div>
+
+  <!-- SKILLS LIST -->
+  <div class="card">
+    <div class="ct">Skills I am building</div>
+    <div id="skills-list"></div>
+  </div>
+
+  <!-- LEARNING LOG -->
+  <div class="card">
+    <div class="ct">📚 Today's Learning Log</div>
+    <label>What did you learn today?</label>
+    <div class="mic-row"><button class="mic-btn" id="mic-learn" onclick="startMic('learn-text','mic-learn','vs-learn')">🎤</button><span class="mic-status" id="vs-learn">Tap to speak</span></div>
+    <textarea id="learn-text" rows="3" placeholder="Aaj kya naya seekha? Source kya tha? Key insight kya tha?"></textarea>
+    <label>Source (Book/Course/Person/Experience)</label>
+    <input type="text" id="learn-source" placeholder="e.g. Atomic Habits Chapter 3...">
+    <label>How will you use this? (Feynman technique)</label>
+    <textarea id="learn-apply" rows="2" placeholder="Ise simple words mein explain karo jaise kisi bacche ko bata rahe ho..."></textarea>
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveLearning()">Save Learning</button>
+    <div id="learning-list" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- IDEAS LOG -->
+  <div class="card">
+    <div class="ct">💡 Ideas Generated Today</div>
+    <div class="mic-row"><button class="mic-btn" id="mic-idea" onclick="startMic('idea-text','mic-idea','vs-idea')">🎤</button><span class="mic-status" id="vs-idea">Tap to speak</span></div>
+    <textarea id="idea-text" rows="2" placeholder="Jo bhi idea aaye — capture karo. Koi bhi chhota nahi hota."></textarea>
+    <button class="btn btn-g btn-sm" style="margin-top:6px;" onclick="saveIdea()">Capture Idea</button>
+    <div id="ideas-today-list" style="margin-top:10px;"></div>
+  </div>
+</div>
+
+<!-- ════ PURPOSE & IKIGAI ════ -->
+<div class="page" id="page-purpose">
+  <div class="ph"><div><div class="ptitle">🌟 Purpose & Ikigai</div><div class="psub">Frankl · Sinek · Garcia · Buettner</div></div></div>
+
+  <!-- IKIGAI -->
+  <div class="card card-g">
+    <div class="ct">🎯 Ikigai — Raison d'être (Your reason for being)</div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px;">Ikigai = intersection of what you LOVE, what you're GOOD AT, what the world NEEDS, what you can be PAID FOR</div>
+    <div class="ikigai-grid">
+      <div class="ikigai-cell" style="border-color:rgba(253,121,168,.3);">
+        <div class="ikigai-label" style="color:var(--pk);">❤️ What I LOVE</div>
+        <textarea id="iki-love" rows="3" placeholder="Jo karna bahut achha lagta hai..."></textarea>
+      </div>
+      <div class="ikigai-cell" style="border-color:rgba(85,239,196,.3);">
+        <div class="ikigai-label" style="color:var(--gr);">⭐ What I'm GOOD AT</div>
+        <textarea id="iki-good" rows="3" placeholder="Jo main naturally well karta hoon..."></textarea>
+      </div>
+      <div class="ikigai-cell" style="border-color:rgba(116,185,255,.3);">
+        <div class="ikigai-label" style="color:var(--bl);">🌍 What World NEEDS</div>
+        <textarea id="iki-need" rows="3" placeholder="World mein kya problem solve kar sakta hoon..."></textarea>
+      </div>
+      <div class="ikigai-cell" style="border-color:rgba(212,168,83,.3);">
+        <div class="ikigai-label" style="color:var(--gd);">💰 What I can be PAID FOR</div>
+        <textarea id="iki-paid" rows="3" placeholder="Log kisliye paise denge mujhe..."></textarea>
+      </div>
+    </div>
+    <button class="btn btn-g" style="margin-top:10px;" onclick="saveIkigai()">Save Ikigai</button>
+  </div>
+
+  <!-- LIFE PURPOSE -->
+  <div class="card">
+    <div class="ct">📜 Life Purpose Statement</div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:8px;">"He who has a why can bear almost any how." — Nietzsche</div>
+    <textarea id="purpose-stmt" rows="3" placeholder="Main is dharti par isliye hoon..."></textarea>
+    <button class="btn btn-g" style="margin-top:8px;" onclick="savePurpose()">Save Purpose</button>
+    <div id="purpose-display" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- VALUES -->
+  <div class="card">
+    <div class="ct">🏆 My Core Values (Rank them)</div>
+    <div id="values-list"></div>
+    <div style="display:flex;gap:7px;margin-top:8px;flex-wrap:wrap;">
+      <input type="text" id="new-value" placeholder="Add a value..." style="flex:1;">
+      <button class="btn btn-g btn-sm" onclick="addValue()">Add</button>
+    </div>
+  </div>
+
+  <!-- LEGACY -->
+  <div class="card">
+    <div class="ct">🌅 Legacy Statement — What do you want to be remembered for?</div>
+    <textarea id="legacy-text" rows="3" placeholder="Jab main yeh duniya chhod jaaunga, log mujhe kisliye yaad karenge..."></textarea>
+    <button class="btn btn-g" style="margin-top:8px;" onclick="saveLegacy()">Save Legacy</button>
+    <div id="legacy-display" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- BUCKET LIST -->
+  <div class="card">
+    <div class="ct">🪣 Bucket List — 100 things before I die</div>
+    <div id="bucket-list"></div>
+    <div style="display:flex;gap:7px;margin-top:8px;flex-wrap:wrap;">
+      <input type="text" id="new-bucket" placeholder="Kuch aise jo zaroor karna hai..." style="flex:1;">
+      <button class="btn btn-g btn-sm" onclick="addBucket()">Add</button>
+    </div>
+  </div>
+</div>
+
+<!-- ════ GRATITUDE & SERVICE ════ -->
+<div class="page" id="page-gratitude">
+  <div class="ph"><div><div class="ptitle">🙏 Gratitude & Service</div><div class="psub">Emmons · Dispenza · Hay · Winfrey</div></div></div>
+
+  <div class="card card-g">
+    <div class="ct">Daily Gratitude Practice</div>
+    <div style="font-size:12px;color:var(--mu);margin-bottom:10px;">Research shows: 5 minutes of gratitude daily rewires the brain for positivity. — Dr. Joe Dispenza</div>
+    <label>1. Meri life mein jo sabse badi nemat hai</label>
+    <input type="text" id="g1" placeholder="Main thankful hoon...">
+    <label>2. Aaj jo achhi cheez hui</label>
+    <input type="text" id="g2" placeholder="Aaj mujhe khushi mili...">
+    <label>3. Koi insaan jiske liye grateful hoon</label>
+    <input type="text" id="g3" placeholder="...ki wajah se...">
+    <label>4. Apne baare mein jo mujhe pasand hai</label>
+    <input type="text" id="g4" placeholder="Mujhe apne aap mein pasand hai...">
+    <label>5. Jo cheez normally ignore karta hoon but grateful hoon</label>
+    <input type="text" id="g5" placeholder="Normally ignore karta hoon but...">
+    <button class="btn btn-g" style="margin-top:10px;" onclick="saveGratitude()">Save Gratitude</button>
+    <button class="btn btn-sm" style="margin-top:10px;" onclick="jarvisGratitude()">✦ JARVIS reflect karo</button>
+    <div id="grat-ai" style="display:none;margin-top:10px;" class="aip">
+      <div class="aih"><div class="aic">J</div><div class="ait">Gratitude Reflection</div></div>
+      <div class="aib" id="grat-ai-t"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="ct">🤝 Service & Kindness Log</div>
+    <label>Aaj maine kisi ki kya madad ki?</label>
+    <input type="text" id="seva-text" placeholder="Random act of kindness, seva, help...">
+    <button class="btn btn-g btn-sm" style="margin-top:6px;" onclick="saveSeva()">Log Service</button>
+    <div id="seva-list" style="margin-top:10px;"></div>
+  </div>
+
+  <!-- PAST GRATITUDE -->
+  <div style="font-weight:600;font-size:14px;margin:10px 0 8px;">Past Gratitude Entries</div>
+  <div id="grat-history"></div>
+</div>
+
 </div><!-- /main -->
 </div><!-- /app -->
 <script>
@@ -1569,9 +2085,9 @@ function go(name){
   document.querySelectorAll('.ni').forEach(n=>{if((n.getAttribute('onclick')||'').includes("'"+name+"'"))n.classList.add('active');});
   closeSidebar();
   const acts={
-    thoughts:renderTimedThoughts,journal:renderJ,wins:renderWins,library:()=>{renderBooks();renderMets();},authors:renderAuthors,sync:()=>{loadJBCredentials();},dayview:()=>renderDayView(),settings:loadSettingsPage,forecast:()=>{renderPatternSummary();},people:renderPeople,vault:renderVault,weekly:()=>{},monthly:renderMoMets,astro:()=>{renderAstro();loadAffirmation();},calendar:renderCal,
+    thoughts:renderTimedThoughts,journal:renderJ,wins:renderWins,library:()=>{renderBooks();renderMets();},authors:renderAuthors,sync:()=>{loadJBCredentials();},dayview:()=>renderDayView(),settings:loadSettingsPage,forecast:()=>{renderPatternSummary();},people:renderPeople,vault:renderVault,weekly:()=>{},monthly:renderMoMets,astro:()=>{renderAstro();loadAffirmation();},calendar:renderCal,mindset:()=>{renderVizList();},emotions:()=>{renderEmotionGrid();renderEmotionLogs();renderRelHealth();},body:()=>{renderBodyTrends();renderMedList();},business:()=>{renderWorkLogs();renderIncomeStreams();},skills:()=>{renderSkillsList();renderLearningList();},purpose:()=>{renderValues();renderBucketList();if(S.purposeStatement)document.getElementById('purpose-stmt').value=S.purposeStatement;if(S.legacyStatement)document.getElementById('legacy-text').value=S.legacyStatement;},gratitude:()=>{renderGratHistory();renderSevaList();},
     people:renderPeople,vault:renderVault,calendar:renderCal,finance:()=>{renderT();renderFinMets();},
-    goals:renderGoals,habits:renderHabits,travel:()=>{renderTravelCal();renderTrips();},
+    goals:renderGoals,habits:()=>{renderHabits();renderBadHabits();renderReadingTracker();},travel:()=>{renderTravelCal();renderTrips();},
     questions:()=>{if(!S.currentQ)loadQ();renderRefls();},
     monthly:renderMoMets,reports:setupReportUI,astro:()=>{renderAstro();loadAffirmation();},
     fitness:()=>{renderFitList();document.getElementById('fit-date').value=today();},
@@ -1680,7 +2196,7 @@ async function jarvisToday(){
   el.style.display='block';t.innerHTML=thinking();
   const recent=S.entries.slice(0,5).map(e=>e.text.slice(0,100)).join(' | ');
   const res=await jarvis(`Morning reflection for ${S.userName}. Context: ${recent||'no entries yet'}. Goals: ${S.goals.slice(0,3).map(g=>g.text).join(', ')||'none'}. Generate a warm 2-3 paragraph morning message. One observation, one encouragement, one thought-provoking question for today. Hinglish.`);
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 
 function saveMorning(){
@@ -1698,7 +2214,7 @@ async function loadGuruMessage(){
   const el=document.getElementById('daily-guru');el.innerHTML=thinking();
   const a=S.astro;
   const res=await jarvis(`Give ${S.userName} a short, powerful daily guidance message (3-4 sentences). Include: one insight from Neville Goddard, Osho, or Stoicism; one practical action for today; one affirmation. Reference their sign ${a.sign||'unknown'} and life path ${a.lifePath||'unknown'} if available. Hinglish. Warm and wise.`);
-  el.innerHTML=`<div style="font-size:13px;color:var(--tx);line-height:1.8;">${res.replace(/\n/g,'<br>')}</div><button class="btn btn-g btn-xs" style="margin-top:8px;" onclick="loadGuruMessage()">↻ Naya guidance</button>`;
+  el.innerHTML=`<div style="font-size:13px;color:var(--tx);line-height:1.8;">${res.split('\n').join('<br>')}</div><button class="btn btn-g btn-xs" style="margin-top:8px;" onclick="loadGuruMessage()">↻ Naya guidance</button>`;
 }
 
 // ══════════════════════════════════════════════════════
@@ -1775,7 +2291,7 @@ async function jarvisRefl(){
   const el=document.getElementById('q-ai-r'),t=document.getElementById('q-ai-t');
   el.style.display='block';t.innerHTML=thinking();
   const res=await jarvis(`Question asked: "${S.currentQ?.en}"\nUser's answer: "${ans}"\n\nRespond with: 1) what their answer reveals about them, 2) a reframe that dissolves any fear/doubt present, 3) one specific small action they can take today. 3 short paragraphs. Hinglish. Warm but direct.`);
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 
 function saveRefl(){
@@ -1893,7 +2409,7 @@ async function jarvisHabits(){
   const el=document.getElementById('habits-ai'),t=document.getElementById('habits-ai-t');el.style.display='block';t.innerHTML=thinking();
   const logs=Object.entries(S.habitLogs).slice(-14).map(([d,l])=>{const dn=S.habits.filter(h=>l[h.id]==='done').map(h=>h.name).join(', ');return `${d}: Done: ${dn||'none'}`;}).join('\n');
   const res=await jarvis(`Analyze 14-day habit data. Give 3 specific insights about patterns, consistency, and one gentle challenge:\n${logs||'No habit data yet.'}`);
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 
 // ══════════════════════════════════════════════════════
@@ -1931,7 +2447,7 @@ async function jarvisFit(){
   const el=document.getElementById('fit-ai'),t=document.getElementById('fit-ai-t');el.style.display='block';t.innerHTML=thinking();
   const logs=S.fitnessLogs.slice(0,10).map(f=>`${f.dateStr}: ex=${f.exercise}, weight=${f.weight}kg, water=${f.water}g, cal=${f.calories}, feel=${f.feel}/10, B:${f.diet?.breakfast?.items||'-'} L:${f.diet?.lunch?.items||'-'} D:${f.diet?.dinner?.items||'-'}`).join('\n');
   const res=await jarvis(`Analyze fitness and diet logs. Give specific insights about exercise consistency, diet quality, and health patterns:\n${logs||'No data yet.'}`);
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 
 // ══════════════════════════════════════════════════════
@@ -1972,7 +2488,7 @@ async function jarvisSleep(){
   const el=document.getElementById('sl-ai'),t=document.getElementById('sl-ai-t');el.style.display='block';t.innerHTML=thinking();
   const logs=S.sleepLogs.slice(0,10).map(l=>`${l.dateStr}: night=${l.night?.hrs}h (${l.night?.qual}/10), nap=${l.nap?.mins}min, IG=${l.screen?.ig}h YT=${l.screen?.yt}h WA=${l.screen?.wa}h total-screen=${[l.screen?.ig,l.screen?.wa,l.screen?.yt,l.screen?.fb].map(Number).reduce((a,b)=>a+b,0)}h`).join('\n');
   const res=await jarvis(`Analyze sleep and screen time. Give specific insights about sleep quality, screen addiction by app, and their health impact:\n${logs||'No data yet.'}`);
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 
 // ══════════════════════════════════════════════════════
@@ -2063,7 +2579,7 @@ function showCalDay(dateKey){
   const el=document.getElementById('cal-trip-detail');const tl=document.getElementById('cal-trip-title');const tb=document.getElementById('cal-trip-body');
   if(!trip){el.style.display='none';return;}
   el.style.display='block';tl.textContent=trip.dest+(trip.type?' · '+trip.type:'');
-  tb.innerHTML=`${trip.from} to ${trip.to}${trip.who?' · With: '+trip.who:''}<br>${trip.highlights||''}${trip.itinerary?'<br><br><strong>Itinerary:</strong><br>'+trip.itinerary.replace(/\n/g,'<br>'):''}`;
+  tb.innerHTML=`${trip.from} to ${trip.to}${trip.who?' · With: '+trip.who:''}<br>${trip.highlights||''}${trip.itinerary?'<br><br><strong>Itinerary:</strong><br>'+trip.itinerary.split('\n').join('<br>'):''}`;
 }
 function renderTrips(){
   const el=document.getElementById('tr-list');if(!el)return;
@@ -2154,7 +2670,7 @@ async function genReport(){
   const recentThoughts=S.entries.slice(0,8).map(e=>e.text.slice(0,80)).join(' | ');
   const a=S.astro;
   const res=await jarvis(`Generate a comprehensive ${S.reportTab} report for period: ${period}.\n\nData summary:\nJournal entries total: ${entries}, Wins: ${wins}, Finance: Income ${fmtc(inc)}, Expense ${fmtc(exp)}, Net ${fmtc(inc-exp)}\nRecent journal themes: ${recentThoughts||'none'}\nUser astro: ${a.sign||'unknown'}, Life Path: ${a.lifePath||'unknown'}\n\nGenerate: 1) Life patterns & growth, 2) Financial health, 3) Emotional/mental state, 4) Habits & energy, 5) Astrological context, 6) 3 specific action items for next period. 5-6 warm, insightful paragraphs. Hinglish.`);
-  el.innerHTML=`<div class="aip"><div class="aih"><div class="aic">J</div><div class="ait">Report — ${period}</div></div><div class="aib">${res.replace(/\n/g,'<br>')}</div></div>`;
+  el.innerHTML=`<div class="aip"><div class="aih"><div class="aic">J</div><div class="ait">Report — ${period}</div></div><div class="aib">${res.split('\n').join('<br>')}</div></div>`;
 }
 
 // ══════════════════════════════════════════════════════
@@ -2663,7 +3179,7 @@ async function genWeekly(){
   const txM=S.transactions.filter(t=>(t.date||'').startsWith(monthStr()));
   const exp=txM.filter(t=>t.type==='expense').reduce((a,t)=>a+Number(t.amount),0);
   const res=await jarvis(`Weekly review for ${S.userName}. Journal: ${recent||'none'}. Wins/lessons: ${wins||'none'}. Expense this month: ${fmtc(exp)}. Write 3-4 paragraphs: themes, patterns, encouragement, challenge for next week. Second person. Hinglish.`);
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 function saveWeekly(){
   const text=`[WEEKLY REVIEW]\nWin: ${document.getElementById('wr-w').value}\nLesson: ${document.getElementById('wr-m').value}\nLearning: ${document.getElementById('wr-l').value}\nNext week: ${document.getElementById('wr-n').value}\nGrateful: ${document.getElementById('wr-g').value}\nFocus: ${document.getElementById('wr-f').value}`;
@@ -2690,7 +3206,7 @@ async function genMonthly(){
   const themes=S.entries.slice(0,10).map(e=>e.text.slice(0,80)).join(' | ');
   const a=S.astro;
   const res=await jarvis(`Monthly life intelligence report for ${S.userName}.\nData: Journal: ${entries} entries, Wins: ${wins}, Finance: ${fmtc(inc)} income / ${fmtc(exp)} expense / ${fmtc(inc-exp)} net. Themes: ${themes||'none'}. Sign: ${a.sign||'?'}, Life Path: ${a.lifePath||'?'}, Name number: ${a.nameNumber||'?'}.\nGenerate comprehensive analysis: patterns, financial health, emotional state, habits, astrological context for this month, 3 action items. 5-6 paragraphs. Hinglish. Personal and specific.`);
-  t.innerHTML=res.replace(/\n/g,'<br>');renderMoMets();
+  t.innerHTML=res.split('\n').join('<br>');renderMoMets();
 }
 
 // ══════════════════════════════════════════════════════
@@ -2725,7 +3241,7 @@ async function askGuru(){
   const el=document.getElementById('guru-ai'),t=document.getElementById('guru-ai-t');el.style.display='block';t.innerHTML=thinking();
   const a=S.astro;
   const res=await jarvis(`Spiritual and life guidance for ${S.userName}. Profile: Sign ${a.sign||'unknown'}, Life Path ${a.lifePath||'unknown'}, Name number ${a.nameNumber||'unknown'}. Question: ${q}\n\nRespond as a wise Guru. Reference Vedic astrology, Neville Goddard's "feeling is the secret", Osho's teachings on awareness, Reiki energy principles, and Stoic philosophy where relevant. Specific, practical, and spiritually insightful. 2-3 paragraphs.`,'You are a spiritual guru with deep knowledge of Vedic astrology, numerology, Neville Goddard, Osho, Reiki, Stoicism, and manifestation principles.');
-  t.innerHTML=res.replace(/\n/g,'<br>');
+  t.innerHTML=res.split('\n').join('<br>');
 }
 function saveSp(){
   const text=document.getElementById('sp-note').value.trim();if(!text)return;
@@ -3781,6 +4297,816 @@ function setRT(t){S.reportTab=t;['w','m','q','y'].forEach((x,i)=>document.getEle
 // LIBRARY
 // ══════════════════════════════════════════════════════
 
+
+// ══════════════════════════════════════════════════════
+// BAD HABITS TRACKER
+// ══════════════════════════════════════════════════════
+function addBadHabit(){
+  const name = prompt('Bad habit naam (e.g. Cigarette, Social Media, Junk Food):');
+  if(!name) return;
+  const emoji = prompt('Emoji (e.g. 🚬 🍔 📱):') || '❌';
+  if(!S.badHabits) S.badHabits = [];
+  S.badHabits.push({id:Date.now(), name, emoji, goal:'quit'});
+  sv('badHabits');
+  renderBadHabits();
+  notify('Bad habit added. Awareness = first step to quitting!','am');
+}
+
+function addGoodHabit(){
+  const name = prompt('Good habit naam (English):');
+  if(!name) return;
+  const hindi = prompt('Hindi mein naam:') || name;
+  const emoji = prompt('Emoji:') || '⭐';
+  S.habits.push({id:Date.now(), name, hindi, icon:emoji});
+  sv('habits');
+  renderHabits();
+}
+
+function renderBadHabits(){
+  const el = document.getElementById('bad-habits-today');
+  if(!el) return;
+  if(!S.badHabits) S.badHabits = [];
+  if(!S.badHabitLogs) S.badHabitLogs = {};
+  const td = today();
+  if(!S.badHabitLogs[td]) S.badHabitLogs[td] = {};
+
+  if(!S.badHabits.length){
+    el.innerHTML = '<div style="color:var(--mu);font-size:13px;padding:8px;">Koi bad habit add nahi ki. "+ Bad Habit" button dabao.</div>';
+    return;
+  }
+
+  el.innerHTML = S.badHabits.map(h => {
+    const count = S.badHabitLogs[td][h.id] || 0;
+    const streak = getBadHabitStreak(h.id);
+    return `<div class="bad-habit-row">
+      <div style="font-size:20px;">${h.emoji}</div>
+      <div style="flex:1;">
+        <div class="bad-habit-name">${h.name}</div>
+        <div style="font-size:11px;color:${streak>0?'var(--gr)':'var(--mu)'};">${streak>0?'🔥 '+streak+' din se zero!':'Aaj kitna?'}</div>
+      </div>
+      <div class="bad-habit-count">
+        <button class="count-btn" onclick="changeBadCount(${h.id},-1)">−</button>
+        <div class="count-display ${count===0?'zero':''}">${count}</div>
+        <button class="count-btn" onclick="changeBadCount(${h.id},1)">+</button>
+      </div>
+      <button class="btn btn-xs btn-r" onclick="deleteBadHabit(${h.id})" style="margin-left:4px;">🗑</button>
+    </div>`;
+  }).join('');
+}
+
+function changeBadCount(id, delta){
+  const td = today();
+  if(!S.badHabitLogs) S.badHabitLogs = {};
+  if(!S.badHabitLogs[td]) S.badHabitLogs[td] = {};
+  const cur = S.badHabitLogs[td][id] || 0;
+  S.badHabitLogs[td][id] = Math.max(0, cur + delta);
+  sv('badHabitLogs');
+  renderBadHabits();
+  if(S.badHabitLogs[td][id] === 0 && delta < 0){
+    notify('🎉 Zero! Excellent willpower!','gr');
+  }
+}
+
+function saveBadHabitLog(){
+  sv('badHabitLogs');
+  notify('Bad habit log saved!','gr');
+}
+
+function deleteBadHabit(id){
+  if(!confirm('Delete this habit?')) return;
+  S.badHabits = (S.badHabits||[]).filter(h=>h.id!==id);
+  sv('badHabits');
+  renderBadHabits();
+}
+
+function getBadHabitStreak(habitId){
+  if(!S.badHabitLogs) return 0;
+  let streak = 0;
+  const d = new Date();
+  for(let i=1; i<=365; i++){
+    d.setDate(d.getDate()-1);
+    const key = d.toISOString().split('T')[0];
+    const count = (S.badHabitLogs[key]||{})[habitId] || 0;
+    if(count === 0) streak++;
+    else break;
+  }
+  return streak;
+}
+
+// ══════════════════════════════════════════════════════
+// READING TRACKER
+// ══════════════════════════════════════════════════════
+function logReadingSession(){
+  // Populate book dropdown
+  const sel = document.getElementById('rs-book');
+  if(sel){
+    const readingBooks = S.books.filter(b=>b.status==='Reading'||b.status==='Finished');
+    sel.innerHTML = readingBooks.map(b=>`<option value="${b.id}">${b.title}</option>`).join('');
+    if(!readingBooks.length) sel.innerHTML = '<option>Pehle Library mein book add karo</option>';
+  }
+  const dateEl = document.getElementById('rs-date');
+  if(dateEl) dateEl.value = today();
+  document.getElementById('reading-modal').classList.add('show');
+}
+
+function saveReadingSession(){
+  const bookId = parseInt(document.getElementById('rs-book')?.value);
+  const start = parseInt(document.getElementById('rs-start')?.value)||0;
+  const end = parseInt(document.getElementById('rs-end')?.value)||0;
+  const dur = parseInt(document.getElementById('rs-dur')?.value)||0;
+  const note = document.getElementById('rs-note')?.value||'';
+  const date = document.getElementById('rs-date')?.value||today();
+
+  if(!bookId||end<=start){ notify('Pages sahi enter karo!','co'); return; }
+
+  if(!S.readingSessions) S.readingSessions = [];
+  const pagesRead = end - start;
+
+  S.readingSessions.unshift({
+    id:Date.now(), bookId, startPage:start, endPage:end,
+    pagesRead, duration:dur, note, date
+  });
+
+  // Update book's current page
+  const book = S.books.find(b=>b.id===bookId);
+  if(book){
+    book.currentPage = end;
+    if(book.pages && end >= book.pages) book.status = 'Finished';
+    sv('books');
+  }
+
+  sv('readingSessions');
+  document.getElementById('reading-modal').classList.remove('show');
+  // Clear fields
+  ['rs-start','rs-end','rs-dur','rs-note'].forEach(id=>{
+    const el=document.getElementById(id);if(el)el.value='';
+  });
+  renderReadingTracker();
+  notify(`✓ ${pagesRead} pages read! Great job! 📖`,'gr');
+}
+
+function renderReadingTracker(){
+  const el = document.getElementById('reading-tracker-list');
+  if(!el) return;
+  if(!S.readingSessions) S.readingSessions = [];
+
+  const readingBooks = S.books.filter(b=>b.status==='Reading'||(S.readingSessions.some(s=>s.bookId===b.id)));
+
+  if(!readingBooks.length){
+    el.innerHTML = '<div style="color:var(--mu);font-size:13px;padding:8px;">Koi book "Reading" status mein nahi. Library mein add karo.</div>';
+    return;
+  }
+
+  const todaySessions = S.readingSessions.filter(s=>s.date===today());
+
+  el.innerHTML = readingBooks.slice(0,5).map(b=>{
+    const sessions = S.readingSessions.filter(s=>s.bookId===b.id);
+    const totalPagesRead = sessions.reduce((a,s)=>a+s.pagesRead,0);
+    const todayPages = todaySessions.filter(s=>s.bookId===b.id).reduce((a,s)=>a+s.pagesRead,0);
+    const progress = b.pages ? Math.min(100,Math.round((b.currentPage||totalPagesRead)/b.pages*100)) : 0;
+
+    return `<div class="reading-book-row">
+      <div style="font-size:24px;">📖</div>
+      <div class="reading-progress">
+        <div class="reading-title">${b.title}</div>
+        <div class="reading-meta">${b.author||''} ${b.pages?'· '+b.pages+' pages':''}</div>
+        ${b.pages?`<div class="reading-pb"><div class="reading-pf" style="width:${progress}%"></div></div>
+        <div style="font-size:11px;color:var(--mu);margin-top:2px;">${progress}% complete · ${b.currentPage||0}/${b.pages} pages</div>`:''}
+        ${sessions.length?`<div style="font-size:11px;color:var(--tl);margin-top:2px;">Total read: ${totalPagesRead} pages</div>`:''}
+      </div>
+      <div style="text-align:center;">
+        <div class="pages-today">${todayPages||0}</div>
+        <div style="font-size:10px;color:var(--mu);">pages today</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ══════════════════════════════════════════════════════
+// NET WORTH TRACKER (Finance page addition)
+// ══════════════════════════════════════════════════════
+function saveNetWorth(){
+  const assets = {
+    cash: parseFloat(document.getElementById('nw-cash')?.value)||0,
+    bank: parseFloat(document.getElementById('nw-bank')?.value)||0,
+    investments: parseFloat(document.getElementById('nw-invest')?.value)||0,
+    property: parseFloat(document.getElementById('nw-property')?.value)||0,
+    other: parseFloat(document.getElementById('nw-other-asset')?.value)||0,
+  };
+  const liabilities = {
+    loans: parseFloat(document.getElementById('nw-loans')?.value)||0,
+    creditCard: parseFloat(document.getElementById('nw-cc')?.value)||0,
+    other: parseFloat(document.getElementById('nw-other-liab')?.value)||0,
+  };
+  const totalAssets = Object.values(assets).reduce((a,b)=>a+b,0);
+  const totalLiab = Object.values(liabilities).reduce((a,b)=>a+b,0);
+  const netWorth = totalAssets - totalLiab;
+
+  if(!S.netWorthHistory) S.netWorthHistory = [];
+  S.netWorthHistory.unshift({date:today(),assets,liabilities,totalAssets,totalLiab,netWorth});
+  sv('netWorthHistory');
+  renderNetWorth();
+  notify(`Net Worth: ${fmtc(netWorth)}`,'gr');
+}
+
+function renderNetWorth(){
+  const el = document.getElementById('nw-result');
+  if(!el||!S.netWorthHistory||!S.netWorthHistory.length) return;
+  const latest = S.netWorthHistory[0];
+  el.innerHTML = `
+    <div class="g3" style="margin-top:10px;">
+      <div class="met"><div class="ml">Total Assets</div><div class="mv" style="color:var(--gr)">${fmtc(latest.totalAssets)}</div></div>
+      <div class="met"><div class="ml">Total Liabilities</div><div class="mv" style="color:var(--co)">${fmtc(latest.totalLiab)}</div></div>
+      <div class="met"><div class="ml">Net Worth</div><div class="mv" style="color:${latest.netWorth>=0?'var(--gr)':'var(--co)'}">${fmtc(latest.netWorth)}</div></div>
+    </div>
+    <div style="font-size:12px;color:var(--mu);margin-top:6px;">Last updated: ${latest.date}</div>`;
+}
+
+// ══════════════════════════════════════════════════════
+// CBT THOUGHT RECORD
+// ══════════════════════════════════════════════════════
+function saveCBT(){
+  const situation = document.getElementById('cbt-situation')?.value.trim();
+  const thought = document.getElementById('cbt-thought')?.value.trim();
+  const emotion = document.getElementById('cbt-emotion')?.value.trim();
+  const intensity = document.getElementById('cbt-intensity')?.value;
+  const challenge = document.getElementById('cbt-challenge')?.value.trim();
+  const balanced = document.getElementById('cbt-balanced')?.value.trim();
+
+  if(!situation||!thought) return notify('Situation aur thought zaroori hain','am');
+
+  if(!S.cbtRecords) S.cbtRecords = [];
+  S.cbtRecords.unshift({id:Date.now(),date:today(),time:nowTime(),situation,thought,emotion,intensity,challenge,balanced});
+  sv('cbtRecords');
+  ['cbt-situation','cbt-thought','cbt-emotion','cbt-challenge','cbt-balanced'].forEach(id=>{
+    const el=document.getElementById(id);if(el)el.value='';
+  });
+  notify('Thought record saved! Yeh practice bahut powerful hai.','gr');
+  renderCBTRecords();
+}
+
+function renderCBTRecords(){
+  const el = document.getElementById('cbt-records');
+  if(!el) return;
+  if(!S.cbtRecords||!S.cbtRecords.length){el.innerHTML='<div style="color:var(--mu);font-size:13px;">Koi records nahi abhi tak.</div>';return;}
+  el.innerHTML = S.cbtRecords.slice(0,5).map(r=>`
+    <div class="cbt-card">
+      <div style="font-size:11px;color:var(--hi);margin-bottom:8px;">${r.date} ${r.time}</div>
+      <div style="font-size:12px;margin-bottom:4px;"><strong style="color:var(--bl)">Situation:</strong> ${r.situation}</div>
+      <div style="font-size:12px;margin-bottom:4px;"><strong style="color:var(--co)">Thought:</strong> ${r.thought}</div>
+      <div style="font-size:12px;margin-bottom:4px;"><strong style="color:var(--am)">Emotion:</strong> ${r.emotion} (${r.intensity}/10)</div>
+      ${r.balanced?`<div style="font-size:12px;"><strong style="color:var(--gr)">Balanced view:</strong> ${r.balanced}</div>`:''}
+      <button class="btn btn-xs btn-r" style="margin-top:6px;" onclick="S.cbtRecords=S.cbtRecords.filter(x=>x.id!=${r.id});sv('cbtRecords');renderCBTRecords()">🗑 Delete</button>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════════════════════
+// OVERRIDE renderHabits TO SHOW BOTH GOOD + BAD
+// ══════════════════════════════════════════════════════
+const _origRenderHabits = renderHabits;
+function renderHabits(){
+  _origRenderHabits();
+  renderBadHabits();
+  renderReadingTracker();
+}
+
+// Init bad habits data
+if(!S.badHabits) S.badHabits = [
+  {id:1, name:'Cigarette', emoji:'🚬', goal:'quit'},
+  {id:2, name:'Junk Food', emoji:'🍔', goal:'reduce'},
+  {id:3, name:'Late Night Phone', emoji:'📱', goal:'quit'},
+];
+if(!S.badHabitLogs) S.badHabitLogs = {};
+if(!S.readingSessions) S.readingSessions = [];
+
+// ══════════════════════════════════════════════════════
+// EMOTIONS (Plutchik's Wheel)
+// ══════════════════════════════════════════════════════
+const EMOTIONS = [
+  {name:'Joy',color:'#FFD700',emoji:'😄'},{name:'Trust',color:'#90EE90',emoji:'🤝'},
+  {name:'Fear',color:'#9370DB',emoji:'😨'},{name:'Surprise',color:'#87CEEB',emoji:'😲'},
+  {name:'Sadness',color:'#6495ED',emoji:'😢'},{name:'Disgust',color:'#8FBC8F',emoji:'🤢'},
+  {name:'Anger',color:'#FF6347',emoji:'😡'},{name:'Anticipation',color:'#FFA500',emoji:'🤩'},
+  {name:'Love',color:'#FF69B4',emoji:'❤️'},{name:'Optimism',color:'#FFD700',emoji:'✨'},
+  {name:'Anxiety',color:'#DDA0DD',emoji:'😰'},{name:'Shame',color:'#BC8F8F',emoji:'😳'},
+  {name:'Guilt',color:'#D2691E',emoji:'😔'},{name:'Gratitude',color:'#98FB98',emoji:'🙏'},
+  {name:'Pride',color:'#FFD700',emoji:'🦁'},{name:'Loneliness',color:'#B0C4DE',emoji:'🌧️'},
+];
+let selectedEmotions = [];
+
+function renderEmotionGrid(){
+  const el = document.getElementById('emotion-grid');
+  if(!el) return;
+  el.innerHTML = EMOTIONS.map(e => 
+    `<div class="emotion-chip ${selectedEmotions.includes(e.name)?'sel':''}" 
+     style="${selectedEmotions.includes(e.name)?'background:'+e.color+';color:#000;border-color:'+e.color:''}"
+     onclick="toggleEmotion('${e.name}','${e.color}')">${e.emoji} ${e.name}</div>`
+  ).join('');
+}
+
+function toggleEmotion(name, color){
+  if(selectedEmotions.includes(name)){
+    selectedEmotions = selectedEmotions.filter(e=>e!==name);
+  } else {
+    selectedEmotions.push(name);
+  }
+  renderEmotionGrid();
+}
+
+function saveEmotion(){
+  if(!selectedEmotions.length){ notify('Pehle emotion select karo','am'); return; }
+  if(!S.emotionLog) S.emotionLog = [];
+  S.emotionLog.unshift({
+    id:Date.now(), date:today(), time:nowTime(),
+    emotions:selectedEmotions,
+    why:document.getElementById('emotion-why')?.value||'',
+    body:document.getElementById('emotion-body')?.value||'',
+    need:document.getElementById('emotion-need')?.value||'',
+  });
+  sv('emotionLog');
+  selectedEmotions = [];
+  renderEmotionGrid();
+  ['emotion-why','emotion-body','emotion-need'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  notify('Emotion logged! Self-awareness++','gr');
+  renderEmotionLogs();
+}
+
+function renderEmotionLogs(){
+  const el = document.getElementById('emotion-log-list');
+  if(!el||!S.emotionLog) return;
+  el.innerHTML = (S.emotionLog||[]).slice(0,5).map(e=>`
+    <div class="ei"><div class="ed">${e.date} ${e.time}</div>
+    <div style="margin:4px 0;">${e.emotions.map(em=>`<span class="badge b-pu">${em}</span>`).join('')}</div>
+    ${e.why?`<div style="font-size:12px;color:var(--mu);">${e.why}</div>`:''}
+    ${e.need?`<div style="font-size:12px;color:var(--tl);">Need: ${e.need}</div>`:''}
+    <button class="del-btn" onclick="S.emotionLog=S.emotionLog.filter(x=>x.id!=${e.id});sv('emotionLog');renderEmotionLogs()">🗑 Delete</button>
+    </div>`).join('');
+}
+
+function saveAnger(){
+  if(!S.angerLog) S.angerLog = [];
+  const trigger = document.getElementById('anger-trigger')?.value;
+  if(!trigger){ notify('Trigger likho','am'); return; }
+  S.angerLog.unshift({id:Date.now(),date:today(),time:nowTime(),
+    trigger,
+    response:document.getElementById('anger-response')?.value||'',
+    reflect:document.getElementById('anger-reflect')?.value||'',
+    intensity:document.getElementById('anger-intensity')?.value||5
+  });
+  sv('angerLog');
+  ['anger-trigger','anger-response','anger-reflect','anger-intensity'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  notify('Anger log saved. Awareness = first step to mastery','gr');
+}
+
+function addRelHealth(){
+  const name = prompt('Person ka naam:');
+  if(!name) return;
+  const score = parseInt(prompt('Relationship health score (1-10):'))||5;
+  const note = prompt('Notes (love language, last interaction):') || '';
+  if(!S.relHealth) S.relHealth = [];
+  S.relHealth.unshift({id:Date.now(),date:today(),name,score,note});
+  sv('relHealth');
+  renderRelHealth();
+}
+
+function renderRelHealth(){
+  const el = document.getElementById('rel-health-list');
+  if(!el) return;
+  if(!S.relHealth||!S.relHealth.length){el.innerHTML='<div style="color:var(--mu);font-size:13px;">Koi data nahi.</div>';return;}
+  el.innerHTML = S.relHealth.slice(0,8).map(r=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--br);">
+      <div class="av">${r.name.slice(0,2).toUpperCase()}</div>
+      <div style="flex:1;"><div style="font-weight:600;font-size:13px;">${r.name}</div>
+      ${r.note?`<div style="font-size:11px;color:var(--mu);">${r.note}</div>`:''}
+      </div>
+      <div style="font-size:18px;font-weight:700;font-family:'Playfair Display',serif;color:${r.score>=7?'var(--gr)':r.score>=4?'var(--am)':'var(--co)'};">${r.score}/10</div>
+      <button class="del-btn" onclick="S.relHealth=S.relHealth.filter(x=>x.id!=${r.id});sv('relHealth');renderRelHealth()">🗑</button>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════════════════════
+// MINDSET
+// ══════════════════════════════════════════════════════
+let mindsetScores = {confidence:5, stress:5, focus:5};
+
+function setMindset(type){
+  S.mindsetToday = type;
+  document.getElementById('ms-growth').style.background = type==='growth'?'var(--grb)':'';
+  document.getElementById('ms-fixed').style.background = type==='fixed'?'var(--cob)':'';
+}
+
+function saveMindsetLog(){
+  if(!S.mindsetLogs) S.mindsetLogs = [];
+  S.mindsetLogs.unshift({
+    id:Date.now(), date:today(), time:nowTime(),
+    mindset:S.mindsetToday||'',
+    limitingBelief:document.getElementById('limiting-belief')?.value||'',
+    challenge:document.getElementById('belief-challenge')?.value||'',
+    confidence:mindsetScores.confidence,
+    stress:mindsetScores.stress,
+    focus:mindsetScores.focus,
+  });
+  sv('mindsetLogs');
+  ['limiting-belief','belief-challenge'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  notify('Mindset log saved!','gr');
+}
+
+async function jarvisMindset(){
+  const el=document.getElementById('mindset-ai'),t=document.getElementById('mindset-ai-t');
+  el.style.display='block';t.innerHTML=thinking();
+  const recent = (S.mindsetLogs||[]).slice(0,5).map(m=>`${m.date}: ${m.mindset}, stress=${m.stress}, confidence=${m.confidence}, belief: ${m.limitingBelief}`).join(' | ');
+  const res = await jarvis(`Analyze mindset patterns: ${recent||'no data'}. Give specific psychological insights. Reference Dweck (growth mindset), CBT, Frankl (meaning). 2-3 paragraphs. Hinglish.`);
+  t.innerHTML = res.split('\n').join('<br>');
+}
+
+function saveViz(){
+  if(!S.vizSessions) S.vizSessions = [];
+  const text = document.getElementById('viz-text')?.value;
+  if(!text){ notify('Visualization describe karo','am'); return; }
+  S.vizSessions.unshift({id:Date.now(),date:today(),time:nowTime(),
+    text,dur:document.getElementById('viz-dur')?.value||0,
+    vivid:document.getElementById('viz-vivid')?.value||5
+  });
+  sv('vizSessions');
+  document.getElementById('viz-text').value='';
+  renderVizList();
+  notify('Visualization logged! Neville Goddard would be proud.','gr');
+}
+
+function renderVizList(){
+  const el = document.getElementById('viz-list');
+  if(!el) return;
+  el.innerHTML = (S.vizSessions||[]).slice(0,3).map(v=>`
+    <div class="viz-card">
+      <div style="font-size:11px;color:var(--hi);">${v.date} · ${v.dur}min · Vividness: ${v.vivid}/10</div>
+      <div style="font-size:13px;margin-top:4px;">${v.text.slice(0,120)}...</div>
+      <button class="del-btn" onclick="S.vizSessions=S.vizSessions.filter(x=>x.id!=${v.id});sv('vizSessions');renderVizList()">🗑</button>
+    </div>`).join('');
+}
+
+function saveAffirm(){
+  if(!S.affirmLog) S.affirmLog = [];
+  const text = document.getElementById('affirm-text')?.value;
+  if(!text) return;
+  S.affirmLog.unshift({id:Date.now(),date:today(),text,count:document.getElementById('affirm-count')?.value||1});
+  sv('affirmLog');
+  document.getElementById('affirm-text').value='';
+  notify('Affirmation logged! Repetition rewires the subconscious.','gr');
+}
+
+// ══════════════════════════════════════════════════════
+// BODY METRICS
+// ══════════════════════════════════════════════════════
+function saveBodyMetrics(){
+  if(!S.bodyLogs) S.bodyLogs = [];
+  const log = {
+    id:Date.now(), date:today(),
+    weight:parseFloat(document.getElementById('bm-weight')?.value)||0,
+    waist:parseFloat(document.getElementById('bm-waist')?.value)||0,
+    energy:parseInt(document.getElementById('bm-energy')?.value)||0,
+    hr:parseInt(document.getElementById('bm-hr')?.value)||0,
+    steps:parseInt(document.getElementById('bm-steps')?.value)||0,
+    cal:parseInt(document.getElementById('bm-cal')?.value)||0,
+    supps:document.getElementById('bm-supps')?.value||'',
+    meds:document.getElementById('bm-meds')?.value||'',
+    notes:document.getElementById('bm-notes')?.value||'',
+  };
+  S.bodyLogs.unshift(log);
+  sv('bodyLogs');
+  renderBodyTrends();
+  notify('Body metrics saved!','gr');
+}
+
+function renderBodyTrends(){
+  const el = document.getElementById('body-trends');
+  const histEl = document.getElementById('body-history');
+  if(!el||!S.bodyLogs||!S.bodyLogs.length) return;
+  const latest = S.bodyLogs[0];
+  const prev = S.bodyLogs[1];
+  const trend = (val,prevVal,unit,higher_is_better=false)=>{
+    if(!prev||!prevVal) return '';
+    const diff = val-prevVal;
+    const better = higher_is_better ? diff>0 : diff<0;
+    return diff===0?'→':(better?`<span style="color:var(--gr)">↓${Math.abs(diff).toFixed(1)}${unit}</span>`:`<span style="color:var(--co)">↑${Math.abs(diff).toFixed(1)}${unit}</span>`);
+  };
+  el.innerHTML = `
+    <div class="body-metric"><div class="bm-val">${latest.weight||'—'}</div><div class="bm-label">Weight kg</div><div class="bm-trend">${trend(latest.weight,prev?.weight,'kg')}</div></div>
+    <div class="body-metric"><div class="bm-val">${latest.steps||'—'}</div><div class="bm-label">Steps</div><div class="bm-trend">${trend(latest.steps,prev?.steps,'',true)}</div></div>
+    <div class="body-metric"><div class="bm-val" style="color:var(--${latest.energy>=7?'gr':latest.energy>=5?'am':'co'})">${latest.energy||'—'}</div><div class="bm-label">Energy</div></div>
+    <div class="body-metric"><div class="bm-val">${latest.hr||'—'}</div><div class="bm-label">Resting HR</div></div>`;
+  if(histEl){
+    histEl.innerHTML = (S.bodyLogs||[]).slice(0,7).map(l=>`
+      <div style="display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--br);font-size:12px;">
+        <div style="color:var(--hi);min-width:75px;">${l.date}</div>
+        <div style="flex:1;color:var(--mu);">Wt:${l.weight}kg Steps:${l.steps} Energy:${l.energy}/10${l.notes?' · '+l.notes.slice(0,40):''}</div>
+        <button class="del-btn" onclick="S.bodyLogs=S.bodyLogs.filter(x=>x.id!=${l.id});sv('bodyLogs');renderBodyTrends()">🗑</button>
+      </div>`).join('');
+  }
+}
+
+function saveMedLog(){
+  if(!S.medLogs) S.medLogs = [];
+  const note = document.getElementById('med-note')?.value;
+  if(!note) return;
+  S.medLogs.unshift({id:Date.now(),date:document.getElementById('med-date')?.value||today(),note});
+  sv('medLogs');
+  document.getElementById('med-note').value='';
+  renderMedList();
+  notify('Medical note saved','gr');
+}
+
+function renderMedList(){
+  const el = document.getElementById('med-list');
+  if(!el) return;
+  el.innerHTML = (S.medLogs||[]).slice(0,5).map(m=>`
+    <div class="ei"><div class="ed">${m.date}</div><div class="ep">${m.note}</div>
+    <button class="del-btn" onclick="S.medLogs=S.medLogs.filter(x=>x.id!=${m.id});sv('medLogs');renderMedList()">🗑</button>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════════════════════
+// CAREER & BUSINESS
+// ══════════════════════════════════════════════════════
+function saveBizMetrics(){
+  if(!S.bizMetrics) S.bizMetrics = [];
+  const rev = parseFloat(document.getElementById('biz-rev')?.value)||0;
+  const target = parseFloat(document.getElementById('biz-target')?.value)||0;
+  S.bizMetrics.unshift({id:Date.now(),date:today(),month:monthStr(),rev,target,
+    leads:parseInt(document.getElementById('biz-leads')?.value)||0,
+    proj:parseInt(document.getElementById('biz-proj')?.value)||0
+  });
+  sv('bizMetrics');
+  const pct = target>0?Math.round(rev/target*100):0;
+  const el = document.getElementById('biz-summary');
+  if(el) el.innerHTML = `<div class="g2" style="margin-top:10px;">
+    <div class="met"><div class="ml">Revenue</div><div class="mv" style="color:var(--gr)">${fmtc(rev)}</div></div>
+    <div class="met"><div class="ml">Target Achievement</div><div class="mv" style="color:${pct>=100?'var(--gr)':pct>=70?'var(--am)':'var(--co)'}">${pct}%</div></div>
+    </div>`;
+  notify('Business metrics saved!','gr');
+}
+
+function saveWorkLog(){
+  if(!S.workLogs) S.workLogs = [];
+  const done = document.getElementById('work-done')?.value;
+  if(!done){ notify('Kya kiya aaj likho!','am'); return; }
+  S.workLogs.unshift({id:Date.now(),date:document.getElementById('work-date')?.value||today(),
+    done, blockers:document.getElementById('work-blockers')?.value||'',
+    tomorrow:document.getElementById('work-tomorrow')?.value||''
+  });
+  sv('workLogs');
+  ['work-done','work-blockers','work-tomorrow'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  renderWorkLogs();
+  notify('Work log saved! Great work today.','gr');
+}
+
+function renderWorkLogs(){
+  const el = document.getElementById('work-log-list');
+  if(!el) return;
+  el.innerHTML = (S.workLogs||[]).slice(0,5).map(w=>`
+    <div class="ei"><div class="ed">${w.date}</div>
+    <div style="font-weight:500;margin-bottom:3px;">✅ ${w.done.slice(0,100)}</div>
+    ${w.blockers?`<div style="font-size:12px;color:var(--co);">🚧 ${w.blockers}</div>`:''}
+    ${w.tomorrow?`<div style="font-size:12px;color:var(--tl);">➡️ Tomorrow: ${w.tomorrow}</div>`:''}
+    <button class="del-btn" onclick="S.workLogs=S.workLogs.filter(x=>x.id!=${w.id});sv('workLogs');renderWorkLogs()">🗑</button>
+    </div>`).join('');
+}
+
+function addIncomeStream(){
+  const name = prompt('Income stream naam (e.g. Salary, Freelance, Business, Rent):');
+  if(!name) return;
+  const amount = parseFloat(prompt('Monthly amount (₹):')||'0');
+  if(!S.incomeStreams) S.incomeStreams = [];
+  S.incomeStreams.push({id:Date.now(),name,amount,active:true});
+  sv('incomeStreams');
+  renderIncomeStreams();
+}
+
+function renderIncomeStreams(){
+  const el = document.getElementById('income-streams-list');
+  if(!el) return;
+  if(!S.incomeStreams||!S.incomeStreams.length){el.innerHTML='<div style="color:var(--mu);font-size:13px;">Koi income stream nahi. Add karo!</div>';return;}
+  const total = S.incomeStreams.reduce((a,s)=>a+s.amount,0);
+  el.innerHTML = S.incomeStreams.map(s=>`
+    <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--br);">
+      <div style="flex:1;font-weight:500;">${s.name}</div>
+      <div style="font-weight:700;color:var(--gr);font-family:'Playfair Display',serif;">${fmtc(s.amount)}/mo</div>
+      <button class="del-btn" onclick="S.incomeStreams=S.incomeStreams.filter(x=>x.id!=${s.id});sv('incomeStreams');renderIncomeStreams()">🗑</button>
+    </div>`).join('') + `<div style="padding:8px 0;font-weight:700;color:var(--gd);">Total: ${fmtc(total)}/month</div>`;
+}
+
+// ══════════════════════════════════════════════════════
+// SKILLS & LEARNING
+// ══════════════════════════════════════════════════════
+function addSkill(){
+  const name = prompt('Skill naam (e.g. Python, Public Speaking, Guitar):');
+  if(!name) return;
+  const level = parseInt(prompt('Current level (1-10):')||'1');
+  const target = parseInt(prompt('Target level (1-10):')||'10');
+  if(!S.skillsList) S.skillsList = [];
+  S.skillsList.push({id:Date.now(),name,level,target,sessions:0,totalMinutes:0});
+  sv('skillsList');
+  renderSkillsList();
+}
+
+function renderSkillsList(){
+  const el = document.getElementById('skills-list');
+  if(!el) return;
+  if(!S.skillsList||!S.skillsList.length){el.innerHTML='<div style="color:var(--mu);font-size:13px;">Koi skill nahi. Add karo!</div>';return;}
+  el.innerHTML = S.skillsList.map(s=>`
+    <div class="skill-row">
+      <div class="skill-name">${s.name}</div>
+      <div class="skill-pb"><div class="skill-pf" style="width:${s.level*10}%"></div></div>
+      <div class="skill-level">${s.level}/${s.target}</div>
+      <button class="btn btn-xs" onclick="updateSkillLevel(${s.id})">+</button>
+      <button class="del-btn" onclick="S.skillsList=S.skillsList.filter(x=>x.id!=${s.id});sv('skillsList');renderSkillsList()">🗑</button>
+    </div>`).join('');
+}
+
+function updateSkillLevel(id){
+  const s = (S.skillsList||[]).find(x=>x.id===id);
+  if(!s) return;
+  s.level = Math.min(s.target, s.level+1);
+  sv('skillsList');
+  renderSkillsList();
+  if(s.level>=s.target) notify('🎉 Skill mastered: '+s.name,'gr');
+}
+
+function saveLearning(){
+  if(!S.learningLog) S.learningLog = [];
+  const text = document.getElementById('learn-text')?.value;
+  if(!text) return;
+  S.learningLog.unshift({id:Date.now(),date:today(),text,
+    source:document.getElementById('learn-source')?.value||'',
+    apply:document.getElementById('learn-apply')?.value||''
+  });
+  sv('learningLog');
+  ['learn-text','learn-source','learn-apply'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  renderLearningList();
+  notify('Learning captured! Knowledge is power.','gr');
+}
+
+function renderLearningList(){
+  const el = document.getElementById('learning-list');
+  if(!el) return;
+  el.innerHTML = (S.learningLog||[]).slice(0,5).map(l=>`
+    <div class="ei"><div class="ed">${l.date}${l.source?' · '+l.source:''}</div>
+    <div style="font-size:13px;">${l.text.slice(0,120)}</div>
+    ${l.apply?`<div style="font-size:12px;color:var(--tl);margin-top:3px;">Apply: ${l.apply.slice(0,80)}</div>`:''}
+    <button class="del-btn" onclick="S.learningLog=S.learningLog.filter(x=>x.id!=${l.id});sv('learningLog');renderLearningList()">🗑</button>
+    </div>`).join('');
+}
+
+function saveIdea(){
+  const text = document.getElementById('idea-text')?.value;
+  if(!text) return;
+  // Save to Vault as Business Idea
+  S.vault.unshift({id:Date.now(),text,cat:'Business Idea',date:dateStr()});
+  sv('vault');
+  document.getElementById('idea-text').value='';
+  notify('Idea captured! 💡','gr');
+}
+
+// ══════════════════════════════════════════════════════
+// PURPOSE & IKIGAI
+// ══════════════════════════════════════════════════════
+function saveIkigai(){
+  S.ikigai = {
+    love:document.getElementById('iki-love')?.value||'',
+    good:document.getElementById('iki-good')?.value||'',
+    need:document.getElementById('iki-need')?.value||'',
+    paid:document.getElementById('iki-paid')?.value||'',
+    date:today()
+  };
+  sv('ikigai');
+  notify('Ikigai saved! This is your compass.','gr');
+}
+
+function savePurpose(){
+  S.purposeStatement = document.getElementById('purpose-stmt')?.value||'';
+  sv('purposeStatement');
+  const el = document.getElementById('purpose-display');
+  if(el&&S.purposeStatement) el.innerHTML = `<div class="viz-card"><div style="font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--gd);">"${S.purposeStatement}"</div></div>`;
+  notify('Purpose statement saved! Read it every morning.','gr');
+}
+
+function addValue(){
+  const text = document.getElementById('new-value')?.value.trim();
+  if(!text) return;
+  if(!S.coreValues) S.coreValues = [];
+  S.coreValues.push({id:Date.now(),text});
+  sv('coreValues');
+  document.getElementById('new-value').value='';
+  renderValues();
+}
+
+function renderValues(){
+  const el = document.getElementById('values-list');
+  if(!el) return;
+  if(!S.coreValues||!S.coreValues.length){el.innerHTML='<div style="color:var(--mu);font-size:13px;">Koi values add nahi ki. Jo most important hain life mein.</div>';return;}
+  el.innerHTML = S.coreValues.map((v,i)=>`
+    <div class="value-item">
+      <div class="value-rank">${i+1}</div>
+      <div class="value-name">${v.text}</div>
+      <button class="del-btn" onclick="S.coreValues=S.coreValues.filter(x=>x.id!=${v.id});sv('coreValues');renderValues()">🗑</button>
+    </div>`).join('');
+}
+
+function saveLegacy(){
+  S.legacyStatement = document.getElementById('legacy-text')?.value||'';
+  sv('legacyStatement');
+  const el = document.getElementById('legacy-display');
+  if(el&&S.legacyStatement) el.innerHTML=`<div class="viz-card"><div style="font-family:'Playfair Display',serif;font-size:15px;font-style:italic;color:var(--pu);">"${S.legacyStatement}"</div></div>`;
+  notify('Legacy statement saved!','gr');
+}
+
+function addBucket(){
+  const text = document.getElementById('new-bucket')?.value.trim();
+  if(!text) return;
+  if(!S.bucketList) S.bucketList = [];
+  S.bucketList.push({id:Date.now(),text,done:false});
+  sv('bucketList');
+  document.getElementById('new-bucket').value='';
+  renderBucketList();
+}
+
+function renderBucketList(){
+  const el = document.getElementById('bucket-list');
+  if(!el) return;
+  if(!S.bucketList||!S.bucketList.length){el.innerHTML='<div style="color:var(--mu);font-size:13px;">Apni bucket list banao! 100 cheezein jo karna chahte ho is life mein.</div>';return;}
+  const done = S.bucketList.filter(b=>b.done).length;
+  el.innerHTML = `<div style="font-size:13px;color:var(--mu);margin-bottom:8px;">${done}/${S.bucketList.length} completed</div>` +
+    S.bucketList.map((b,i)=>`
+      <div style="display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--br);">
+        <div onclick="toggleBucket(${b.id})" style="width:18px;height:18px;border-radius:4px;border:1.5px solid var(--br2);cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:${b.done?'var(--tl)':'transparent'};color:${b.done?'var(--bg)':'transparent'};font-size:11px;">✓</div>
+        <div style="flex:1;font-size:13px;${b.done?'text-decoration:line-through;color:var(--mu)':''}">${i+1}. ${b.text}</div>
+        <button class="del-btn" onclick="S.bucketList=S.bucketList.filter(x=>x.id!=${b.id});sv('bucketList');renderBucketList()">🗑</button>
+      </div>`).join('');
+}
+
+function toggleBucket(id){
+  const b = (S.bucketList||[]).find(x=>x.id===id);
+  if(!b) return;
+  b.done=!b.done;
+  sv('bucketList');
+  renderBucketList();
+  if(b.done) notify('🎉 Bucket list item complete! Amazing!','gr');
+}
+
+// ══════════════════════════════════════════════════════
+// GRATITUDE
+// ══════════════════════════════════════════════════════
+function saveGratitude(){
+  if(!S.gratitudeLog) S.gratitudeLog = [];
+  const items = [1,2,3,4,5].map(i=>document.getElementById('g'+i)?.value||'').filter(Boolean);
+  if(!items.length){ notify('Kuch toh likho!','am'); return; }
+  S.gratitudeLog.unshift({id:Date.now(),date:today(),time:nowTime(),items});
+  sv('gratitudeLog');
+  [1,2,3,4,5].forEach(i=>{const el=document.getElementById('g'+i);if(el)el.value='';});
+  renderGratHistory();
+  notify('Gratitude saved! Tumhara brain rewiring ho raha hai positivity ke liye.','gr');
+}
+
+async function jarvisGratitude(){
+  const el=document.getElementById('grat-ai'),t=document.getElementById('grat-ai-t');
+  el.style.display='block';t.innerHTML=thinking();
+  const today_grat = [1,2,3,4,5].map(i=>document.getElementById('g'+i)?.value).filter(Boolean).join(', ');
+  const res = await jarvis(`Reflect on this gratitude: ${today_grat||'no input yet'}. Give a warm, deep insight about abundance mindset. Reference Emmons research on gratitude, Dispenza on emotions. 2 paragraphs. Hinglish.`);
+  t.innerHTML = res.split('\n').join('<br>');
+}
+
+function renderGratHistory(){
+  const el = document.getElementById('grat-history');
+  if(!el) return;
+  el.innerHTML = (S.gratitudeLog||[]).slice(0,5).map(g=>`
+    <div class="ei"><div class="ed">${g.date} ${g.time}</div>
+    ${g.items.map((item,i)=>`<div class="grat-item"><div class="grat-num">${i+1}</div><div>${item}</div></div>`).join('')}
+    <button class="del-btn" onclick="S.gratitudeLog=S.gratitudeLog.filter(x=>x.id!=${g.id});sv('gratitudeLog');renderGratHistory()">🗑</button>
+    </div>`).join('');
+}
+
+function saveSeva(){
+  const text = document.getElementById('seva-text')?.value;
+  if(!text) return;
+  if(!S.sevaLog) S.sevaLog = [];
+  S.sevaLog.unshift({id:Date.now(),date:today(),text});
+  sv('sevaLog');
+  document.getElementById('seva-text').value='';
+  renderSevaList();
+  notify('Service logged! Karma++','gr');
+}
+
+function renderSevaList(){
+  const el = document.getElementById('seva-list');
+  if(!el) return;
+  el.innerHTML = (S.sevaLog||[]).slice(0,5).map(s=>`
+    <div class="ei"><div class="ed">${s.date}</div><div>${s.text}</div>
+    <button class="del-btn" onclick="S.sevaLog=S.sevaLog.filter(x=>x.id!=${s.id});sv('sevaLog');renderSevaList()">🗑</button>
+    </div>`).join('');
+}
+
+// ══════════════════════════════════════════════════════
+// LOAD PAGE DATA on navigation
+// ══════════════════════════════════════════════════════
 // ══════════════════════════════════════════════════════
 // START
 // ══════════════════════════════════════════════════════
