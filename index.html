@@ -2825,62 +2825,78 @@ function startMic(taId, btnId, vsId){
   const btn = document.getElementById(btnId);
   const vs = document.getElementById(vsId);
 
-  // Stop if already recording this mic
+  // Stop if already recording
   if(_activeMicBtn === btnId){ stopMic(); return; }
-  if(_mic){ _mic.stop(); }
+  if(_mic){ stopMic(); }
 
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if(!SR){ notify('Voice input: Chrome browser use karo (mobile + laptop dono pe).','co'); return; }
+  if(!SR){ notify('Voice input sirf Chrome mein kaam karta hai.','co'); return; }
 
   _mic = new SR();
-  _mic.continuous = true;
-  _mic.interimResults = true;
-  _mic.lang = 'hi-IN'; // Accepts Hindi naturally; English words also recognized
+  _mic.continuous = false;      // FALSE — prevents triple repeat on Android
+  _mic.interimResults = false;  // FALSE — cleaner results, no duplicates
+  _mic.lang = 'hi-IN';          // Hindi primary, English words also work
   _activeMicBtn = btnId;
+  let _started = false;
 
   if(btn) btn.classList.add('recording');
-  if(vs) vs.textContent = '🔴 Sun raha hoon... (dobara tap karo rokne ke liye)';
+  if(vs) vs.textContent = '🔴 Sun raha hoon...';
 
-  let final = ta ? ta.value : '';
+  const existingText = ta ? ta.value : '';
+
+  _mic.onstart = () => { _started = true; };
 
   _mic.onresult = e => {
-    let interim = '';
-    for(let i = e.resultIndex; i < e.results.length; i++){
-      if(e.results[i].isFinal) final += e.results[i][0].transcript + ' ';
-      else interim = e.results[i][0].transcript;
+    // Take only the final result — no duplicates
+    const transcript = Array.from(e.results)
+      .filter(r => r.isFinal)
+      .map(r => r[0].transcript)
+      .join(' ');
+    if(transcript && ta){
+      ta.value = existingText + (existingText ? ' ' : '') + transcript;
     }
-    if(ta) ta.value = final + interim;
   };
 
   _mic.onerror = e => {
-    if(e.error === 'no-speech') return;
-    notify('Mic error: ' + e.error + ' — Chrome mein mic permission check karo','co');
+    if(e.error === 'no-speech'){ 
+      if(vs) vs.textContent = 'Kuch nahi suna — dobara try karo';
+      setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; },2000);
+    } else if(e.error === 'not-allowed'){
+      notify('Mic permission do — browser settings mein Allow karo','co');
+    } else {
+      notify('Mic error: ' + e.error,'co');
+    }
     stopMic();
   };
 
   _mic.onend = () => {
-    if(_activeMicBtn !== btnId) return;
-    const text = ta ? ta.value.trim() : '';
     if(btn) btn.classList.remove('recording');
     _activeMicBtn = null;
-    // Check if has Devanagari (Hindi/Marathi) — translate to English
+    _mic = null;
+    const text = ta ? ta.value.trim() : '';
+    // Auto-translate Hindi/Marathi to English
     const hasHindi = /[\u0900-\u097F]/.test(text);
-    if(hasHindi && S.apiKey && text.length > 5){
-      if(vs) vs.textContent = '⟳ Translating to English...';
-      jarvis('Translate this Hindi/Marathi text to English. Keep meaning exactly same. Return ONLY translated text:\n\n' + text)
+    if(hasHindi && S.apiKey && text.length > 3){
+      if(vs) vs.textContent = '⟳ Translating...';
+      jarvis('Translate this Hindi/Marathi text to English. Return ONLY the translation, nothing else:\n\n' + text)
         .then(translated => {
-          if(ta && translated && !translated.startsWith('API')) ta.value = translated;
-          if(vs) vs.textContent = '✓ Translated to English';
-          setTimeout(() => { if(vs) vs.textContent = 'Tap to speak'; }, 3000);
+          if(ta && translated && !translated.includes('Error')) ta.value = translated;
+          if(vs) vs.textContent = '✓ Done';
+          setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; },2000);
         });
     } else {
       if(vs) vs.textContent = '✓ Done';
-      setTimeout(() => { if(vs) vs.textContent = 'Tap to speak'; }, 2000);
+      setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; },2000);
     }
   };
 
-  try { _mic.start(); notify('🎤 Bol — Hindi, English, ya Marathi mein. Mic icon dobara tap karo rokne ke liye.','tl'); }
-  catch(e){ notify('Mic start nahi hua: ' + e.message,'co'); }
+  try{ 
+    _mic.start(); 
+    notify('🎤 Bol — Hindi, English, Marathi. Mic icon dobara tap karo rokne ke liye.','tl'); 
+  } catch(e){ 
+    notify('Mic start nahi hua — page refresh karo','co'); 
+    stopMic();
+  }
 }
 
 function stopMic(){
