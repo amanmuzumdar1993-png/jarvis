@@ -2825,80 +2825,112 @@ function startMic(taId, btnId, vsId){
   const btn = document.getElementById(btnId);
   const vs = document.getElementById(vsId);
 
-  // Stop if already recording
+  // If already recording this button — stop
   if(_activeMicBtn === btnId){ stopMic(); return; }
+  // Stop any other mic
   if(_mic){ stopMic(); }
 
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if(!SR){ notify('Voice input sirf Chrome mein kaam karta hai.','co'); return; }
+  if(!SR){
+    notify('Voice input kaam nahi karta is browser mein. Chrome use karo.','co');
+    return;
+  }
 
+  // Request permission explicitly first
+  navigator.mediaDevices.getUserMedia({audio:true})
+  .then(stream => {
+    stream.getTracks().forEach(t => t.stop()); // stop stream, just needed permission
+    _startRecording(taId, btnId, vsId, ta, btn, vs);
+  })
+  .catch(err => {
+    notify('Mic permission denied. Browser settings mein microphone Allow karo.','co');
+    if(vs) vs.textContent = 'Permission denied';
+  });
+}
+
+function _startRecording(taId, btnId, vsId, ta, btn, vs){
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   _mic = new SR();
-  _mic.continuous = false;      // FALSE — prevents triple repeat on Android
-  _mic.interimResults = false;  // FALSE — cleaner results, no duplicates
-  _mic.lang = 'hi-IN';          // Hindi primary, English words also work
+  _mic.continuous = true;
+  _mic.interimResults = true;
+  _mic.lang = 'hi-IN';
+  _mic.maxAlternatives = 1;
   _activeMicBtn = btnId;
-  let _started = false;
 
-  if(btn) btn.classList.add('recording');
-  if(vs) vs.textContent = '🔴 Sun raha hoon...';
+  if(btn){ btn.classList.add('recording'); btn.textContent = '⏹'; }
+  if(vs) vs.textContent = '🔴 Bol — roko ke liye mic dobara dabao';
 
-  const existingText = ta ? ta.value : '';
-
-  _mic.onstart = () => { _started = true; };
+  let finalText = ta ? ta.value : '';
+  let lastResult = '';
 
   _mic.onresult = e => {
-    // Take only the final result — no duplicates
-    const transcript = Array.from(e.results)
-      .filter(r => r.isFinal)
-      .map(r => r[0].transcript)
-      .join(' ');
-    if(transcript && ta){
-      ta.value = existingText + (existingText ? ' ' : '') + transcript;
+    let interim = '';
+    let newFinal = '';
+    for(let i = e.resultIndex; i < e.results.length; i++){
+      const t = e.results[i][0].transcript;
+      if(e.results[i].isFinal){
+        // Prevent duplicate — check if same as last result
+        if(t.trim() !== lastResult.trim()){
+          newFinal += t;
+          lastResult = t.trim();
+        }
+      } else {
+        interim = t;
+      }
     }
+    if(newFinal) finalText += newFinal + ' ';
+    if(ta) ta.value = finalText + interim;
+    if(vs) vs.textContent = '🔴 ' + (interim || 'Sun raha hoon...');
   };
 
   _mic.onerror = e => {
-    if(e.error === 'no-speech'){ 
-      if(vs) vs.textContent = 'Kuch nahi suna — dobara try karo';
-      setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; },2000);
-    } else if(e.error === 'not-allowed'){
-      notify('Mic permission do — browser settings mein Allow karo','co');
+    if(e.error === 'no-speech') return; // ignore silence, keep listening
+    if(e.error === 'not-allowed'){
+      notify('Mic blocked. Chrome Settings → Site Settings → Microphone → Allow karo.','co');
+    } else if(e.error === 'network'){
+      notify('Internet check karo — voice recognition ke liye network chahiye.','co');
+    } else if(e.error === 'audio-capture'){
+      notify('Mic nahi mila. Laptop ka mic check karo.','co');
     } else {
-      notify('Mic error: ' + e.error,'co');
+      notify('Mic error: ' + e.error,'am');
     }
-    stopMic();
   };
 
   _mic.onend = () => {
-    if(btn) btn.classList.remove('recording');
-    _activeMicBtn = null;
+    // Auto-restart if still supposed to be recording (continuous mode)
+    if(_activeMicBtn === btnId && _mic){
+      try{ _mic.start(); } catch(e){ /* already stopped */ }
+      return;
+    }
+    // Stopped intentionally
+    if(btn){ btn.classList.remove('recording'); btn.textContent = '🎤'; }
     _mic = null;
-    const text = ta ? ta.value.trim() : '';
-    // Auto-translate Hindi/Marathi to English
-    const hasHindi = /[\u0900-\u097F]/.test(text);
-    if(hasHindi && S.apiKey && text.length > 3){
-      if(vs) vs.textContent = '⟳ Translating...';
-      jarvis('Translate this Hindi/Marathi text to English. Return ONLY the translation, nothing else:\n\n' + text)
-        .then(translated => {
-          if(ta && translated && !translated.includes('Error')) ta.value = translated;
-          if(vs) vs.textContent = '✓ Done';
-          setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; },2000);
+    const text = (ta ? ta.value : '').trim();
+    // Auto-translate if Hindi/Marathi detected
+    const hasDevanagari = /[ऀ-ॿ]/.test(text);
+    if(hasDevanagari && S.apiKey && text.length > 3){
+      if(vs) vs.textContent = '⟳ English mein translate ho raha hai...';
+      jarvis('Translate to English only, return ONLY translated text:\n' + text)
+        .then(result => {
+          if(ta && result && !result.includes('Error')) ta.value = result;
+          if(vs) vs.textContent = '✓ Translated!';
+          setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; }, 2500);
         });
     } else {
       if(vs) vs.textContent = '✓ Done';
-      setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; },2000);
+      setTimeout(()=>{ if(vs) vs.textContent = 'Tap to speak'; }, 2000);
     }
   };
 
-  try{ 
-    _mic.start(); 
-    notify('🎤 Bol — Hindi, English, Marathi. Mic icon dobara tap karo rokne ke liye.','tl'); 
-  } catch(e){ 
-    notify('Mic start nahi hua — page refresh karo','co'); 
-    stopMic();
+  try{
+    _mic.start();
+    notify('🎤 Recording shuru — Hindi, English, Marathi — sab chalega. Rokne ke liye mic button dobara dabao.','tl');
+  } catch(e){
+    if(btn){ btn.classList.remove('recording'); btn.textContent = '🎤'; }
+    _activeMicBtn = null;
+    notify('Mic start nahi hua. Page refresh karo (F5) aur dobara try karo.','co');
   }
 }
-
 function stopMic(){
   if(_mic){ try{ _mic.stop(); }catch(e){} _mic = null; }
   if(_activeMicBtn){
